@@ -1,0 +1,19 @@
+{
+  "name": "scorecard_sync",
+  "version": "1.0.0",
+  "description": "College Scorecard API ingestion skill for OpenClaw",
+  "main": "scorecard_sync.js",
+  "scripts": {
+    "start": "node scorecard_sync.js",
+    "sync": "node scorecard_sync.js",
+    "sync:ca": "node scorecard_sync.js state=CA",
+    "sync:tx": "node scorecard_sync.js state=TX"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
